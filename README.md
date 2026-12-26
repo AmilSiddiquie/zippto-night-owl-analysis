@@ -1,4 +1,3 @@
-
 # Zippto Night Owl — Night-Time Delivery Analysis
 
 ## Project Overview
